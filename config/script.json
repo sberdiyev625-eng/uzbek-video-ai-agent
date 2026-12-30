@@ -1,0 +1,45 @@
+{
+  "title": "O‘zbek tilida video",
+  "language": "uz",
+  "scenes": [
+    {
+      "kind": "title",
+      "text": "O‘zbek tilida video",
+      "sub": "Sun‘iy intellekt davri",
+      "start": 0.0,
+      "dur": 3.6
+    },
+    {
+      "kind": "bullet",
+      "text": "Matn o‘zbek tilida",
+      "sub": "Aniq, ravon va tushunarli",
+      "say": "Matn o‘zbek tilida yozilgan. Har bir so‘z aniq va tushunarli.",
+      "start": 3.6,
+      "dur": 3.2
+    },
+    {
+      "kind": "bullet",
+      "text": "Ovoz va subtitrlar",
+      "sub": "Har bir so‘z ekranda aks etadi",
+      "say": "Ovoz va subtitrlar bir-biriga mos. Har bir so‘z ekranda aks etadi.",
+      "start": 6.8,
+      "dur": 3.2
+    },
+    {
+      "kind": "bullet",
+      "text": "Ranglar va harakat",
+      "sub": "Animatsiya va effektlar bilan",
+      "say": "Ranglar va harakat video ga jon bag‘ishlaydi.",
+      "start": 10.0,
+      "dur": 3.2
+    },
+    {
+      "kind": "outro",
+      "text": "Keyingi hikoyagacha!",
+      "sub": "Yangi g‘oyalar sari",
+      "say": "Keyingi hikoyagacha! Yangi g‘oyalar sari.",
+      "start": 13.2,
+      "dur": 3.0
+    }
+  ]
+}
